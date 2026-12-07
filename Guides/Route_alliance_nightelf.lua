@@ -21,11 +21,11 @@ T 456 @58.7,44.3 id=2079
 A 457 @58.7,44.3 id=2079 lvl=3
 A 459 @57.8,45.2 id=1992 lvl=3
 A 916 @57.8,41.6 id=2082 lvl=4 req=3
-A 97977 @57.8,45.2 race=NightElf id=1992 lvl=3
+A 97977 @57.8,45.2 id=1992 lvl=3
 A 2159 @61.2,47.6 id=6780 lvl=5
 C 459 @55.3,44.8 mobs=1989,1988
 T 459 @57.8,45.2 id=1992
-C 97977 @54.9,38.9 race=NightElf
+C 97977 @54.9,38.9
 T 4495 @54.6,33.0 id=8584
 A 3519 @54.6,33.0 id=8584 lvl=4 req=2
 A 97236 "Tue ce monstre : son butin lance la quête" @56.6,26.3 mobs=1994 lvl=5
@@ -35,7 +35,7 @@ T 3519 @60.9,42.0 id=8583
 A 3521 @60.9,42.0 id=8583 lvl=4 req=2
 T 457 @58.7,44.3 id=2079
 T 916 @57.8,41.6 id=2082
-T 97977 @57.8,45.2 race=NightElf id=1992
+T 97977 @57.8,45.2 id=1992
 T 97236 @57.8,41.6 id=2082
 A 917 @57.8,41.6 id=2082 lvl=5
 T 2159 @55.6,59.8 id=6736
@@ -81,16 +81,16 @@ T 487 @54.6,58.5 id=2151
 T 483 @56.0,57.3 id=2078
 T 99053 @56.0,59.5 id=2081
 T 99047 @55.3,56.8 id=6094
-A 99050 @55.3,56.8 race=NightElf id=6094 lvl=10 req=4
+A 99050 @55.3,56.8 id=6094 lvl=10 req=4
 A 488 @60.4,56.2 id=2150 lvl=5 req=4
 A 918 @60.9,68.5 id=2080 lvl=7 req=4
-C 99050 @55.3,68.3 race=NightElf mobs=275703,275708,276099
+C 99050 @54.7,68.6 mobs=275703,275708,276099
 C 918 @52.7,73.1 mobs=2022,2025,2027,2029,2030
 T 918 @60.9,68.5 id=2080
-T 99050 @55.3,56.8 race=NightElf id=6094
-A 99073 @55.3,56.8 race=NightElf id=6094 lvl=10 req=4
+T 99050 @55.3,56.8 id=6094
+A 99073 @55.3,56.8 id=6094 lvl=10 req=4
 C 488 @50.1,44.2 mobs=272096,2042,1998,1995,1996
-T 99073 @37.5,36.8 race=NightElf id=275683
+T 99073 @37.5,36.8 id=275683
 A 937 @38.3,34.4 id=3519 lvl=11 req=6 danger=1
 C 937 @35.2,36.9 mobs=2017,272046,2021,272034,2015 danger=1
 T 937 @38.3,34.4 id=3519 danger=1
@@ -136,7 +136,7 @@ T 3524 @36.6,45.6 id=10219
 A 953 @40.3,59.7 id=3639 lvl=12 req=9
 C 958 @42.7,60.2 mobs=2177,2178,2176
 C 953 @43.3,58.7
-C 98025 @44.5,58.6 mobs=270196
+C 98025 @44.5,58.3 mobs=270196
 T 953 @40.3,59.7 id=3639
 A 4681 @36.6,45.6 id=10219 lvl=14 req=11
 T 98025 @37.7,43.4 id=2930
@@ -421,7 +421,6 @@ T 1338 @64.6,37.2 id=5413
 T 92748 @61.9,30.6 id=11026
 A 92750 @61.9,30.6 id=11026 lvl=16 req=9
 A 97894 @59.4,34.3 id=7232 lvl=17 req=13
-A 399 @57.7,47.9 id=1646 lvl=15 req=10
 A 97234 @38.8,62.4 id=268568 lvl=18 req=13
 A 97220 @30.4,29.0 id=268511 lvl=15 req=9
 T 97234 @75.0,30.1 id=2504
@@ -450,7 +449,6 @@ ns.RegisterGuide({
 M westfall
 G "Rejoins Marche de l'Ouest" @30.0,86.0 r=40 upto=24
 A 103 @30.0,86.0 id=392 lvl=16 req=10 danger=1
-C 399 @36.2,54.5
 T 132 @56.3,47.5 id=234
 A 135 @56.3,47.5 id=234 lvl=18 req=14
 C 103 @52.3,23.8 mobs=573,1032,114,276061,36 danger=1
@@ -594,7 +592,7 @@ ns.RegisterGuide({
     name = "Sombrivage 25-26",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 25, maxLevel = 26,
-    next = "alliance-nightelf-25-redridge-2",
+    next = "alliance-nightelf-25-duskwood-2",
     text = [[
 M darkshore
 G "Rejoins Sombrivage" @37.4,41.8 r=40 upto=27
@@ -616,14 +614,79 @@ T 4733 @36.6,45.6 id=10219
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-25-redridge-2",
-    name = "Les Carmines 25-26",
+    id = "alliance-nightelf-25-duskwood-2",
+    name = "Bois de la Pénombre 25-26",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 25, maxLevel = 26,
-    next = "alliance-nightelf-26-wetlands-2",
+    next = "alliance-nightelf-26-redridge-2",
+    text = [[
+M duskwood
+G "Rejoins Bois de la Pénombre" @75.8,45.3 r=40 upto=28
+B "Lie ta pierre de foyer à l'auberge" @73.9,44.4 id=6790
+A 56 @73.5,46.8 id=264 lvl=24 req=18
+A 90 @73.8,43.5 id=272 lvl=25 req=18
+A 101 @75.8,45.3 id=265 lvl=25 req=18
+A 165 @75.3,48.8 id=633 lvl=25 req=17
+A 96139 @72.6,47.6 id=268 lvl=23 req=18
+C 56 @79.4,70.8 mobs=48,203
+T 56 @73.5,46.8 id=264
+A 57 @73.5,46.8 id=264 lvl=26 req=18
+C 90 @35.0,24.8 mobs=3823,923,213,3824,565
+T 165 @28.1,31.5 id=289
+A 148 @28.1,31.5 id=289 lvl=24 req=20
+C 101 @24.0,33.4 mobs=930,539,217,569,202
+C 57 @21.1,45.4 mobs=202,531
+C 96139 @21.1,55.6
+A 95 @7.8,34.1 id=311 lvl=25 req=20
+A 96137 "Tue ce monstre : son butin lance la quête" @8.6,37.1 mobs=272260 lvl=25 req=18
+T 95 @49.9,77.7
+A 230 @49.9,77.7 lvl=25 req=20
+H "Utilise ta pierre de foyer" @73.9,44.4 id=6790
+T 90 @73.8,43.5 id=272
+T 101 @75.8,45.3 id=265
+T 96139 @72.6,47.6 id=268
+T 57 @73.5,46.8 id=264
+T 148 @75.8,45.3 id=265
+A 66 @75.8,45.3 id=265 lvl=28 req=22
+A 149 @75.8,45.3 id=265 lvl=24 req=20
+T 66 @72.5,46.9 id=267
+T 149 @82.0,59.1 id=302
+A 154 @82.0,59.1 id=302 lvl=24 req=20
+T 154 @75.8,45.3 id=265
+A 157 @75.8,45.3 id=265 lvl=24 req=20
+C 96137 @66.9,28.9 mobs=923,628
+T 96137 @72.6,47.6 id=268
+T 157 @28.1,31.5 id=289
+A 158 @28.1,31.5 id=289 lvl=24 req=20
+T 230 @7.8,34.1 id=311
+A 262 @7.8,34.1 id=311 lvl=25 req=20
+T 158 @73.8,44.5 id=273
+T 262 @75.8,45.3 id=265
+A 156 @73.8,44.5 id=273 lvl=24 req=20
+A 265 @75.8,45.3 id=265 lvl=25 req=20
+T 265 @72.5,46.9 id=267
+A 266 @72.5,46.9 id=267 lvl=25 req=20
+T 266 @73.8,44.5 id=273
+A 453 @73.8,44.5 id=273 lvl=25 req=20
+C 156 @21.1,45.4 mobs=202,531
+T 453 @18.4,56.4 id=288
+A 268 @18.4,56.4 id=288 lvl=25 req=20
+T 268 @7.8,34.1 id=311
+T 156 @73.8,44.5 id=273
+A 159 @73.8,44.5 id=273 lvl=24 req=20
+T 159 @28.1,31.5 id=289
+]],
+})
+
+ns.RegisterGuide({
+    id = "alliance-nightelf-26-redridge-2",
+    name = "Les Carmines 26-27",
+    faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
+    minLevel = 26, maxLevel = 27,
+    next = "alliance-nightelf-27-wetlands-2",
     text = [[
 M redridge
-G "Rejoins Les Carmines" @28.4,49.0 r=40 upto=28
+G "Rejoins Les Carmines" @28.4,49.0 r=40 upto=29
 A 20 @28.4,49.0 id=382 lvl=21 req=18
 A 169 @24.5,46.2 group=1 lvl=26 req=15
 A 91 @24.6,44.3 id=900 lvl=23 req=17
@@ -646,14 +709,14 @@ T 169 @24.9,44.5 group=1 id=344
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-26-wetlands-2",
-    name = "Les Paluns 26-27",
+    id = "alliance-nightelf-27-wetlands-2",
+    name = "Les Paluns 27-28",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
-    minLevel = 26, maxLevel = 27,
-    next = "alliance-nightelf-27-duskwood-2",
+    minLevel = 27, maxLevel = 28,
+    next = "alliance-nightelf-28-duskwood-3",
     text = [[
 M wetlands
-G "Rejoins Les Paluns" @8.3,58.6 r=40 upto=29
+G "Rejoins Les Paluns" @8.3,58.6 r=40 upto=30
 B "Lie ta pierre de foyer à l'auberge" @10.7,61.0 id=1464
 A 281 @8.3,58.6 id=1242 lvl=25 req=20
 A 98221 @9.9,57.5 id=2104 lvl=28 req=23
@@ -683,6 +746,9 @@ T 294 @38.2,50.9 id=1078
 A 295 @38.2,50.9 id=1078 lvl=27 req=22
 C 295 @33.9,48.3 mobs=1022,1023
 T 295 @38.2,50.9 id=1078
+A 296 @38.2,50.9 id=1078 lvl=29 req=22
+C 296 @33.3,51.5 mobs=1353
+T 296 @38.2,50.9 id=1078
 A 277 @56.4,40.4 id=1244 lvl=23 req=20
 C 277 @44.0,33.5 mobs=1010,1011,1012,1009,1013
 C 470 @44.5,25.5 mobs=1032,1033,1031
@@ -691,97 +757,52 @@ A 275 @56.4,40.4 id=1244 lvl=26 req=20
 C 275 @26.6,37.3 mobs=1040
 H "Utilise ta pierre de foyer" @10.7,61.0 id=1464
 T 470 @11.8,58.0 id=2111
+A 472 @10.8,55.9 id=2097 lvl=30 req=25
+A 98208 @7.9,55.8 id=270844 lvl=29 req=22
+C 98208 @12.2,63.8
+T 98208 @7.9,55.8 id=270844
+T 472 @49.8,18.3 id=1071
 T 275 @56.4,40.4 id=1244
 ]],
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-27-duskwood-2",
-    name = "Bois de la Pénombre 27-29",
+    id = "alliance-nightelf-28-duskwood-3",
+    name = "Bois de la Pénombre 28-29",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
-    minLevel = 27, maxLevel = 29,
+    minLevel = 28, maxLevel = 29,
     next = "alliance-nightelf-29-wetlands-3",
     text = [[
 M duskwood
-G "Rejoins Bois de la Pénombre" @75.8,45.3 r=40 upto=31
-B "Lie ta pierre de foyer à l'auberge" @73.9,44.4 id=6790
-A 56 @73.5,46.8 id=264 lvl=24 req=18
-A 66 @75.8,45.3 id=265 lvl=28 req=22
-A 90 @73.8,43.5 id=272 lvl=25 req=18
-A 101 @75.8,45.3 id=265 lvl=25 req=18
-A 165 @75.3,48.8 id=633 lvl=25 req=17
-A 173 @75.8,47.6 id=663 lvl=28 req=23
-A 96139 @72.6,47.6 id=268 lvl=23 req=18
-T 66 @72.5,46.9 id=267
-C 56 @79.4,70.8 mobs=48,203
-C 173 @64.2,69.9 mobs=533
-T 56 @73.5,46.8 id=264
-T 173 @75.8,47.6 id=663
-A 57 @73.5,46.8 id=264 lvl=26 req=18
-C 90 @35.0,24.8 mobs=3823,923,213,3824,565
-T 165 @28.1,31.5 id=289
-A 148 @28.1,31.5 id=289 lvl=24 req=20
-C 101 @24.0,33.4 mobs=930,539,217,569,202
-C 57 @21.1,45.4 mobs=202,531
-C 96139 @21.1,55.6
-A 95 @7.8,34.1 id=311 lvl=25 req=20
-T 95 @49.9,77.7
-A 230 @49.9,77.7 lvl=25 req=20
-T 90 @73.8,43.5 id=272
-T 101 @75.8,45.3 id=265
-T 96139 @72.6,47.6 id=268
-T 57 @73.5,46.8 id=264
-T 148 @75.8,45.3 id=265
-A 149 @75.8,45.3 id=265 lvl=24 req=20
-A 221 @75.8,47.6 id=663 lvl=29 req=23
-T 149 @82.0,59.1 id=302
-A 154 @82.0,59.1 id=302 lvl=24 req=20
-T 154 @75.8,45.3 id=265
-A 157 @75.8,45.3 id=265 lvl=24 req=20
-C 221 @64.5,72.8 mobs=205
-T 221 @75.8,47.6 id=663
-T 157 @28.1,31.5 id=289
-A 158 @28.1,31.5 id=289 lvl=24 req=20
-T 230 @7.8,34.1 id=311
-A 262 @7.8,34.1 id=311 lvl=25 req=20
-H "Utilise ta pierre de foyer" @73.9,44.4 id=6790
-T 158 @73.8,44.5 id=273
-T 262 @75.8,45.3 id=265
-A 156 @73.8,44.5 id=273 lvl=24 req=20
-A 265 @75.8,45.3 id=265 lvl=25 req=20
-T 265 @72.5,46.9 id=267
-A 266 @72.5,46.9 id=267 lvl=25 req=20
-T 266 @73.8,44.5 id=273
-A 453 @73.8,44.5 id=273 lvl=25 req=20
-C 156 @21.1,45.4 mobs=202,531
-T 453 @18.4,56.4 id=288
-A 268 @18.4,56.4 id=288 lvl=25 req=20
-T 268 @7.8,34.1 id=311
+G "Rejoins Bois de la Pénombre" @28.1,31.5 r=40 upto=31
+A 133 @28.1,31.5 id=289 lvl=27 req=20
+C 133 @23.9,33.3 mobs=604,570,210,3,948
+T 133 @28.1,31.5 id=289
 A 323 @7.8,34.1 id=311 lvl=28 req=20
 C 323 @16.1,35.6 mobs=785,1110,787
 T 323 @7.8,34.1 id=311
 A 269 @7.8,34.1 id=311 lvl=29 req=20
-T 156 @73.8,44.5 id=273
-A 159 @73.8,44.5 id=273 lvl=24 req=20
-T 159 @28.1,31.5 id=289
-A 133 @28.1,31.5 id=289 lvl=27 req=20
-C 133 @23.9,33.3 mobs=604,570,210,3,948
-T 133 @28.1,31.5 id=289
-A 134 @28.1,31.5 id=289 lvl=30 req=20
 A 96138 "Tue ce monstre : son butin lance la quête" @14.7,61.3 mobs=272273 lvl=30 req=18
-C 134 @33.4,76.3
 C 96138 @34.2,73.8 mobs=212,892
+A 134 @28.1,31.5 id=289 lvl=30 req=20
+C 134 @33.4,76.3
 T 134 @28.1,31.5 id=289
 A 160 @28.1,31.5 id=289 lvl=30 req=20
 T 96138 @72.6,47.6 id=268
 T 160 @71.9,46.4 id=263
 A 58 @73.5,46.8 id=264 lvl=30 req=18
+A 173 @75.8,47.6 id=663 lvl=28 req=23
 A 251 @71.9,46.4 id=263 lvl=30 req=20
 T 251 @72.6,47.6 id=268
 A 401 @72.6,47.6 id=268 lvl=30 req=20
 T 401 @72.6,47.6 id=268
 A 252 @72.6,47.6 id=268 lvl=30 req=20
 T 252 @71.9,46.4 id=263
+C 173 @64.2,69.9 mobs=533
+T 173 @75.8,47.6 id=663
+A 221 @75.8,47.6 id=663 lvl=29 req=23
+C 221 @64.5,72.8 mobs=205
+T 221 @75.8,47.6 id=663
 C 58 @24.4,33.3 mobs=604
 T 58 @73.5,46.8 id=264
 ]],
@@ -795,18 +816,10 @@ ns.RegisterGuide({
     next = "alliance-nightelf-29-stormwind-2",
     text = [[
 M wetlands
-G "Rejoins Les Paluns" @10.8,55.9 r=40 upto=31
-A 472 @10.8,55.9 id=2097 lvl=30 req=25
-A 98208 @7.9,55.8 id=270844 lvl=29 req=22
-C 98208 @12.2,63.8
-T 98208 @7.9,55.8 id=270844
-A 296 @38.2,50.9 id=1078 lvl=29 req=22
-C 296 @33.3,51.5 mobs=1353
-T 296 @38.2,50.9 id=1078
+H "Utilise ta pierre de foyer" @10.7,61.0 id=1464
 A 98223 @53.5,54.6 lvl=31 req=23
 A 98293 @58.9,45.1 lvl=30 req=22
 C 98293 @70.4,47.4
-T 472 @49.8,18.3 id=1071
 A 631 @49.9,18.2 id=1075 lvl=31 req=26
 A 303 @49.7,18.2 group=1 id=1074 lvl=30 req=22
 C 303 @47.3,16.9 group=1 mobs=1053,1052,1051,1054
@@ -831,21 +844,20 @@ G "Rejoins Hurlevent" @49.6,44.5 r=40 upto=32
 T 269 @49.9,46.0 id=1212
 A 270 @49.9,46.0 id=1212 lvl=29 req=20
 A 1274 @49.6,44.5 id=4982 lvl=28 req=28
-T 399 @57.7,47.9 id=1646
+T 1075 @53.0,86.6 id=4078
+A 690 @50.5,87.5 id=2708 lvl=32 req=30
+T 135 @78.3,70.7 id=332
 T 98190 @80.2,38.4 id=1748
 T 1274 @80.2,44.1 id=4960
 A 1241 @80.2,44.1 id=4960 lvl=28 req=28
 A 98191 @80.2,38.4 id=1748 lvl=25 req=20
-T 135 @78.3,70.7 id=332
 T 1241 @76.3,85.1 id=4959
 A 1242 @76.3,85.1 id=4959 lvl=28 req=28
 B "Lie ta pierre de foyer à l'auberge" @60.4,75.3 id=6740
 T 1242 @66.0,74.1 id=482
 A 1243 @66.0,74.1 id=482 lvl=28 req=28
-T 1075 @53.0,86.6 id=4078
 T 98191 @48.4,50.2 id=928
 A 98219 @48.4,50.2 id=928 lvl=30 req=20
-A 690 @50.5,87.5 id=2708 lvl=32 req=30
 ]],
 })
 
@@ -892,7 +904,7 @@ ns.RegisterGuide({
     name = "Contreforts de Hautebrande 30-31",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 30, maxLevel = 31,
-    next = "alliance-nightelf-30-duskwood-3",
+    next = "alliance-nightelf-30-duskwood-4",
     text = [[
 M hillsbrad
 G "Rejoins Contreforts de Hautebrande" @52.1,58.7 r=40 upto=32
@@ -903,7 +915,7 @@ A 98071 @52.1,58.7 id=2705 lvl=27 req=23
 A 98059 @46.4,50.2 id=251493 lvl=27 req=23
 C 536 @43.9,68.0 mobs=2377,2376 danger=1
 T 536 @51.5,58.4 id=2228 danger=1
-C 98059 @29.8,41.6
+C 98059 @29.6,42.6
 T 98059 @46.4,50.2 id=251493
 C 98071 @72.2,80.4
 T 98071 @52.1,58.7 id=2705
@@ -911,14 +923,14 @@ T 98071 @52.1,58.7 id=2705
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-30-duskwood-3",
+    id = "alliance-nightelf-30-duskwood-4",
     name = "Bois de la Pénombre 30-31",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 30, maxLevel = 31,
-    next = "alliance-nightelf-30-wetlands-5",
+    next = "alliance-nightelf-31-hillsbrad-2",
     text = [[
 M duskwood
-G "Rejoins Bois de la Pénombre" @75.8,47.6 r=40 upto=32
+G "Rejoins Bois de la Pénombre" @75.8,47.6 r=40 upto=33
 T 1243 @74.8,44.2 id=840
 A 222 @75.8,47.6 id=663 lvl=31 req=23
 A 1244 @74.8,44.2 id=840 lvl=30 req=28
@@ -928,19 +940,6 @@ A 223 @75.8,47.6 id=663 lvl=31 req=23
 T 223 @75.3,49.0 id=661
 C 1244 @23.9,72.1
 T 1244 @74.8,44.2 id=840
-]],
-})
-
-ns.RegisterGuide({
-    id = "alliance-nightelf-30-wetlands-5",
-    name = "Les Paluns 30-31",
-    faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
-    minLevel = 30, maxLevel = 31,
-    next = "alliance-nightelf-31-hillsbrad-2",
-    text = [[
-M wetlands
-G "Rejoins Les Paluns" @49.9,18.2 r=40 upto=33
-T 633 @49.9,18.2 id=1075
 ]],
 })
 
@@ -972,7 +971,7 @@ ns.RegisterGuide({
     name = "Vallée de Strangleronce 31-32",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 31, maxLevel = 32,
-    next = "alliance-nightelf-31-ashenvale-2",
+    next = "alliance-nightelf-31-wetlands-5",
     text = [[
 M stv
 G "Rejoins Vallée de Strangleronce" @26.9,77.2 r=40 upto=33
@@ -992,6 +991,20 @@ T 198 @38.0,3.4 id=738
 A 215 @38.0,3.4 id=738 lvl=33 req=30
 T 215 @38.0,3.0 id=469
 T 575 @28.3,77.6 id=2495
+]],
+})
+
+ns.RegisterGuide({
+    id = "alliance-nightelf-31-wetlands-5",
+    name = "Les Paluns 31-32",
+    faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
+    minLevel = 31, maxLevel = 32,
+    next = "alliance-nightelf-31-ashenvale-2",
+    text = [[
+M wetlands
+G "Rejoins Les Paluns" @49.9,18.2 r=40 upto=33
+T 633 @49.9,18.2 id=1075
+A 634 @49.9,18.2 id=1075 lvl=31 req=28
 ]],
 })
 
@@ -1056,10 +1069,10 @@ A 97284 @66.4,11.8 id=5642 lvl=33 req=30
 T 1438 @54.9,26.1 id=5644
 C 97284 @54.2,29.0 mobs=4663,4666,4665,4664
 T 97284 @66.4,11.8 id=5642
-A 5741 @38.9,27.2 id=11863 lvl=33 req=30
-C 5741 @55.2,30.1 mobs=13019
 A 1382 @66.7,10.9 id=5396 lvl=35 req=30
 A 1385 @66.7,10.9 id=5396 lvl=35 req=30
+A 5741 @38.9,27.2 id=11863 lvl=33 req=30
+C 5741 @55.2,30.1 mobs=13019
 T 5741 @38.9,27.2 id=11863
 T 1382 @36.2,79.2 id=5397
 A 1384 @36.2,79.2 id=5397 lvl=32 req=30
@@ -1080,10 +1093,10 @@ ns.RegisterGuide({
     name = "Mille pointes 33-34",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 33, maxLevel = 34,
-    next = "alliance-nightelf-33-stonetalon-2",
+    next = "alliance-nightelf-34-dustwallow",
     text = [[
 M needles
-G "Rejoins Mille pointes" @80.2,75.9 r=40 upto=35
+G "Rejoins Mille pointes" @80.2,75.9 r=40 upto=36
 A 1105 @78.1,77.1 id=4453 lvl=30 req=28 danger=1
 A 1175 @81.6,78.0 id=4629 lvl=33 req=28 danger=1
 A 1176 @80.2,75.9 id=4630 lvl=30 req=29
@@ -1101,21 +1114,6 @@ T 1105 @78.1,77.1 id=4453 danger=1
 T 1110 @77.8,77.3 id=4452
 A 1106 @78.1,77.1 id=4454 lvl=35 req=26
 T 1176 @80.2,75.9 id=4630
-]],
-})
-
-ns.RegisterGuide({
-    id = "alliance-nightelf-33-stonetalon-2",
-    name = "Les Serres-Rocheuses 33-34",
-    faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
-    minLevel = 33, maxLevel = 34,
-    next = "alliance-nightelf-34-dustwallow",
-    text = [[
-M stonetalon
-G "Rejoins Les Serres-Rocheuses" @37.1,8.1 r=40 upto=36
-A 1057 @37.1,8.1 id=3994 lvl=27 req=20
-C 1057 @35.8,68.5 mobs=4022,4024,4023,4025
-T 1057 @37.1,8.1 id=3994
 ]],
 })
 
@@ -1186,10 +1184,10 @@ ns.RegisterGuide({
     name = "Marais des Chagrins 34-35",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 34, maxLevel = 35,
-    next = "alliance-nightelf-35-stv-3",
+    next = "alliance-nightelf-34-stv-3",
     text = [[
 M swamp
-G "Rejoins Marais des Chagrins" @26.0,31.4 r=40 upto=37
+G "Rejoins Marais des Chagrins" @26.0,31.4 r=40 upto=36
 A 1389 @26.0,31.4 id=1776 lvl=35 req=30
 A 93430 @26.5,30.4 id=254770 lvl=35 req=30 danger=1
 A 93585 @22.3,50.4 id=255597 lvl=34 req=30
@@ -1203,13 +1201,14 @@ T 93430 @26.5,30.4 id=254770 danger=1
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-35-stv-3",
-    name = "Vallée de Strangleronce 35-36",
+    id = "alliance-nightelf-34-stv-3",
+    name = "Vallée de Strangleronce 34-35",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
-    minLevel = 35, maxLevel = 36,
+    minLevel = 34, maxLevel = 35,
     next = "alliance-nightelf-35-badlands",
     text = [[
 M stv
+L 35 "Tue des monstres autour de toi jusqu'au niveau 35"
 G "Rejoins Vallée de Strangleronce" @27.0,77.1 r=40 upto=37
 B "Lie ta pierre de foyer à l'auberge" @27.0,77.3 id=6807
 A 189 @27.0,77.1 id=737 lvl=35 req=30 danger=1
@@ -1277,7 +1276,7 @@ ns.RegisterGuide({
     name = "Rives Claires 36-37",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 36, maxLevel = 37,
-    next = "alliance-nightelf-37-stv-4",
+    next = "alliance-nightelf-36-swamp-2",
     text = [[
 M riverglades
 G "Rejoins Rives Claires" @66.7,81.0 r=40 upto=38
@@ -1298,7 +1297,69 @@ A 95147 @23.7,67.8 id=260026 lvl=37 req=36
 T 95147 @39.6,74.7 id=259353
 A 95148 @39.6,74.7 id=259353 lvl=37 req=36
 T 95148 @66.7,81.0 id=257558
+]],
+})
+
+ns.RegisterGuide({
+    id = "alliance-nightelf-36-swamp-2",
+    name = "Marais des Chagrins 36-37",
+    faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
+    minLevel = 36, maxLevel = 37,
+    next = "alliance-nightelf-36-arathi-2",
+    text = [[
+M swamp
+G "Rejoins Marais des Chagrins" @24.7,32.6 r=40 upto=38
+A 93429 @24.7,32.6 id=254775 lvl=35 req=30 danger=1
+A 1396 @26.7,59.8 id=5476 lvl=37 req=30
+C 1396 @38.0,34.8 mobs=767,858,1084
+T 1396 @26.7,59.8 id=5476
+A 1421 @26.7,59.8 id=5476 lvl=35 req=30
+C 93429 @61.2,24.0 mobs=760,759,762,761 danger=1
+C 1421 @64.5,18.3
+T 93429 @24.7,32.6 id=254775 danger=1
+T 1421 @26.7,59.8 id=5476
+]],
+})
+
+ns.RegisterGuide({
+    id = "alliance-nightelf-36-arathi-2",
+    name = "Hautes-terres d'Arathi 36-37",
+    faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
+    minLevel = 36, maxLevel = 37,
+    next = "alliance-nightelf-36-riverglades-2",
+    text = [[
+M arathi
+G "Rejoins Hautes-terres d'Arathi" @45.8,47.6 r=40 upto=38
+T 634 @45.8,47.6 id=2700
+A 95315 @45.8,47.6 id=2700 lvl=38 req=36
+A 682 @45.8,47.6 group=1 id=2700 lvl=37 req=30
+A 642 @62.5,33.7 lvl=37 req=30 danger=1
+C 642 @84.2,32.9 mobs=2572,2574,2573 danger=1
+T 642 @84.3,30.9 danger=1
+A 663 @31.8,82.7 id=2766 lvl=35 req=35
+T 663 @32.3,81.4 id=2610
+]],
+})
+
+ns.RegisterGuide({
+    id = "alliance-nightelf-36-riverglades-2",
+    name = "Rives Claires 36-37",
+    faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
+    minLevel = 36, maxLevel = 37,
+    next = "alliance-nightelf-37-stv-4",
+    text = [[
+M riverglades
 L 37 "Tue des monstres autour de toi jusqu'au niveau 37"
+G "Rejoins Rives Claires" @63.4,80.6 r=40 upto=39
+T 95315 @66.7,81.0 id=257558
+A 95603 @61.8,83.1 id=262031 lvl=38 req=36
+A 95943 @63.4,80.6 id=260070 lvl=38 req=36
+C 95603 @61.0,85.0 mobs=262037
+T 95603 @61.8,83.1 id=262031
+A 95613 @61.8,83.1 id=262031 lvl=38 req=36
+T 95613 @61.8,83.1 id=262031
+A 95615 @61.8,83.1 id=262031 lvl=38 req=36
+T 95615 @61.8,83.1 id=262031
 A 94614 @54.9,73.0 id=258317 lvl=38 req=36
 A 94615 @54.9,73.0 id=258317 lvl=38 req=36
 C 94615 @54.5,78.1
@@ -1319,15 +1380,7 @@ A 94678 @39.6,74.7 id=259353 lvl=38 req=36
 A 94923 @43.3,82.7 id=259049 lvl=38 req=36
 C 94923 @49.3,78.7
 T 94923 @43.3,82.7 id=259049
-C 94617 @54.6,85.0 mobs=258522
-A 95603 @61.8,83.1 id=262031 lvl=38 req=36
-A 95943 @63.4,80.6 id=260070 lvl=38 req=36
-C 95603 @61.0,85.0 mobs=262037
-T 95603 @61.8,83.1 id=262031
-A 95613 @61.8,83.1 id=262031 lvl=38 req=36
-T 95613 @61.8,83.1 id=262031
-A 95615 @61.8,83.1 id=262031 lvl=38 req=36
-T 95615 @61.8,83.1 id=262031
+C 94617 @54.7,85.2 mobs=258522
 T 94617 @54.9,73.0 id=258317
 C 95943 @51.1,57.2
 A 96063 @68.2,48.6 id=263367 lvl=38 req=36
@@ -1336,7 +1389,7 @@ T 96063 @68.2,48.6 id=263367
 T 95943 @63.4,80.6 id=260070
 A 96009 @63.4,80.6 id=260070 lvl=38 req=36
 C 96009 @39.2,61.8
-C 94678 @30.7,61.7 mobs=255772,255769,255770
+C 94678 @30.6,61.1 mobs=255772,255769,255770
 T 94678 @39.6,74.7 id=259353
 C 94931 @19.6,68.8
 T 94931 @41.2,62.9 id=256438
@@ -1360,17 +1413,17 @@ A 207 @37.8,3.6 id=739 lvl=38 req=30
 A 574 @38.0,3.3 id=733 lvl=38 req=30
 A 93443 @38.0,3.0 lvl=36 req=36
 C 574 @46.0,7.7 mobs=938,941
-T 574 @38.0,3.0 id=469
 A 97047 @44.3,7.9 id=218230 lvl=38 req=30 danger=1
 C 97047 @49.0,6.2 mobs=939,978,813 danger=1
 T 97047 @44.3,7.9 id=218230 danger=1
 A 97048 @44.3,7.9 id=218230 lvl=38 req=30
-C 192 @49.2,22.7 mobs=684
-T 192 @35.5,10.6 id=718
+T 574 @38.0,3.0 id=469
 C 188 @32.2,17.4 mobs=729
 C 207 @29.5,19.1
 T 188 @35.6,10.6 id=717
 T 207 @37.8,3.6 id=739
+C 192 @49.2,22.7 mobs=684
+T 192 @35.5,10.6 id=718
 T 97048 @27.7,76.7 id=218229
 ]],
 })
@@ -1391,25 +1444,25 @@ T 94924 @59.5,64.0 id=259352
 A 94925 @59.5,64.0 id=259352 lvl=39 req=36
 A 95064 @59.5,64.0 id=259352 lvl=39 req=36
 A 95426 @59.5,64.0 id=259352 lvl=39 req=36
-C 94925 @59.1,53.6 mobs=259054,259055
+C 94925 @59.2,53.6 mobs=259055,259054
 T 94925 @59.5,64.0 id=259352
 A 94928 @59.5,64.0 id=259352 lvl=39 req=36
-C 95984 @66.0,51.2 mobs=263348
+C 95984 @66.1,52.0 mobs=263348
 T 95984 @59.5,64.0 id=259352
 A 94881 @66.8,81.1 id=257591 lvl=38 req=36 danger=1
 B "Lie ta pierre de foyer à l'auberge" @78.8,54.0 id=255894
 T 93443 @77.1,52.9 id=255897
 T 94928 @77.1,52.9 id=255897
-C 95064 @59.6,37.2 mobs=256749
+C 95064 @59.7,37.3 mobs=256749
 C 95426 @60.2,36.7
 A 94829 @52.8,42.4 id=258697 lvl=40 req=36
 T 94829 @52.8,42.4 id=258697
 A 95642 @47.7,47.3 id=256831 lvl=40 req=36
-C 94881 @47.2,48.1 mobs=256798,254560 danger=1
+C 94881 @47.2,48.2 mobs=256798,254560 danger=1
 T 95642 @47.7,47.3 id=256831
 A 94961 @47.3,51.4 id=259158 lvl=40 req=36
 A 95643 @47.7,47.3 id=256831 lvl=40 req=36 danger=1
-C 94961 @47.1,48.1 mobs=256952,256798,254560,260969
+C 94961 @47.1,48.4 mobs=256952,256798,254560,260969
 C 95643 @48.0,49.7 mobs=262169,261711 danger=1
 T 94961 @47.3,51.4 id=259158
 T 95643 @47.7,47.3 id=256831 danger=1
@@ -1420,15 +1473,15 @@ T 94858 @52.8,42.4 id=258697 danger=1
 C 94963 @41.6,47.7
 T 94963 @41.6,47.7
 A 94842 @41.2,62.9 id=256438 lvl=38 req=36
-C 94842 @50.7,78.0 mobs=258588,255899,258574,258573
+C 94842 @50.5,77.9 mobs=258588,255899,258574,258573
 T 95064 @59.5,64.0 id=259352
 T 95426 @59.5,64.0 id=259352
 A 95066 @59.5,64.0 id=259352 lvl=39 req=36
 A 96067 @68.2,48.6 id=263367 lvl=40 req=36
-C 96067 @68.0,49.0 mobs=263369
+C 96067 @68.1,49.0 mobs=263369
 T 96067 @68.2,48.6 id=263367
 A 95121 @79.0,54.2 id=259962 lvl=40 req=36 danger=1
-C 95121 @72.7,65.0 mobs=255901,256807,256801,255898,255899 danger=1
+C 95121 @73.2,65.1 mobs=255901,256807,255898,256801,255899 danger=1
 T 95121 @79.0,54.2 id=259962 danger=1
 T 94881 @66.8,81.1 id=257591 danger=1
 T 95066 @66.7,81.0 id=257558
@@ -1437,7 +1490,7 @@ A 94879 @66.8,81.1 id=257591 lvl=40 req=36
 T 94842 @41.2,62.9 id=256438
 A 94843 @41.2,62.9 id=256438 lvl=38 req=36
 T 94843 @41.2,62.9 id=256438
-C 94877 @47.4,48.3 mobs=256952,256798,254560
+C 94877 @47.1,48.4 mobs=256952,256798,254560
 C 94879 @46.4,49.2
 T 94877 @66.7,81.0 id=257558
 T 94879 @66.8,81.1 id=257591
@@ -1451,16 +1504,16 @@ T 95913 @63.8,82.2 id=263089
 A 95961 @63.8,82.2 id=263089 lvl=38 req=36
 T 95329 @59.5,64.0 id=259352
 A 95986 @59.5,64.0 group=1 id=259352 lvl=41 req=36
-C 95986 @59.8,52.8 group=1 mobs=263315
+C 95986 @60.0,53.2 group=1 mobs=263315
 A 95260 @72.4,61.9 lvl=42 req=38
 T 95961 @78.8,54.2 id=263120
 T 95260 @80.0,52.5 id=260231
 A 95118 @79.5,52.7 id=259961 lvl=41 req=36
 A 95219 @77.1,52.9 id=255897 lvl=41 req=40
 A 95988 @78.8,54.0 id=255894 lvl=38 req=36
-C 95118 @73.1,64.9 mobs=256801,255898
+C 95118 @73.1,65.0 mobs=256801,255898
 T 95118 @79.5,52.7 id=259961
-C 95988 @87.1,30.1 mobs=256807
+C 95988 @87.0,30.1 mobs=256807
 T 95988 @78.8,54.0 id=255894
 A 95957 @78.8,54.0 id=255894 lvl=38 req=36
 T 95957 @78.8,54.2 id=263120
@@ -1475,7 +1528,7 @@ ns.RegisterGuide({
     name = "Terres ingrates 40-41",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 40, maxLevel = 41,
-    next = "alliance-nightelf-40-arathi-2",
+    next = "alliance-nightelf-40-arathi-3",
     text = [[
 M badlands
 G "Rejoins Terres ingrates" @53.8,43.3 r=40 upto=42
@@ -1501,51 +1554,44 @@ T 97617 @54.6,12.9 id=269577
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-40-arathi-2",
+    id = "alliance-nightelf-40-arathi-3",
     name = "Hautes-terres d'Arathi 40-41",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 40, maxLevel = 41,
     next = "alliance-nightelf-41-riverglades-4",
     text = [[
 M arathi
-G "Rejoins Hautes-terres d'Arathi" @46.2,47.8 r=40 upto=43
+G "Rejoins Hautes-terres d'Arathi" @84.3,30.9 r=40 upto=43
+A 651 @84.3,30.9 lvl=38 req=30
+C 627 @84.6,31.6
 A 691 @46.2,47.8 id=2788 lvl=36 req=30
-A 95315 @45.8,47.6 id=2700 lvl=38 req=36
-A 682 @45.8,47.6 group=1 id=2700 lvl=37 req=30
 A 684 @46.0,47.8 group=1 lvl=39 req=30
 A 685 @46.0,47.8 group=1 lvl=40 req=30
-A 642 @62.5,33.7 lvl=37 req=30
-C 627 @84.6,31.6
-C 642 @84.2,32.9 mobs=2572,2574,2573
-T 642 @84.3,30.9
-A 651 @84.3,30.9 lvl=38 req=30
-C 691 @68.3,80.0 mobs=2555,2556,2554,2557,2605
-T 691 @46.2,47.8 id=2788
-A 693 @46.6,47.0 id=2789 lvl=39 req=30
 A 92872 @29.0,59.7 id=2782 lvl=38 req=32
 C 682 @27.5,63.8 group=1 mobs=2588,2590,2591
 C 684 @29.6,63.0 group=1 mobs=2783
 C 685 @26.1,65.6 group=1 mobs=2599,2597
 A 92867 @27.0,57.2 group=1 id=219 lvl=39 req=32
 C 92867 @27.0,63.9 group=1 mobs=2588,2590,2569,2558
-A 663 @31.8,82.7 id=2766 lvl=35 req=35
-T 663 @32.3,81.4 id=2610
 A 662 @32.8,81.5 id=2767 lvl=40 req=35
 A 664 @34.0,80.8 id=2769 lvl=40 req=35
 C 662 @21.9,85.1
 C 664 @21.9,86.6 mobs=2595,2596
 T 662 @32.8,81.5 id=2767
 T 664 @34.0,80.8 id=2769
-C 92872 @14.6,68.6
+C 92872 @15.0,67.8
 T 92872 @29.0,59.7 id=2782
 T 92867 @27.0,57.2 group=1 id=219
 C 651 @25.6,30.4 mobs=2760
 T 651 @36.2,57.4
-C 693 @54.8,81.9 mobs=2793
-T 693 @46.6,47.0 id=2789
+C 691 @68.3,80.0 mobs=2555,2556,2554,2557,2605
+T 691 @46.2,47.8 id=2788
+A 693 @46.6,47.0 id=2789 lvl=39 req=30
 T 682 @45.8,47.6 group=1 id=2700
 T 684 @45.8,47.6 group=1 id=2700
 T 685 @45.8,47.6 group=1 id=2700
+C 693 @54.8,81.9 mobs=2793
+T 693 @46.6,47.0 id=2789
 ]],
 })
 
@@ -1561,22 +1607,21 @@ H "Utilise ta pierre de foyer" @78.8,54.0 id=255894
 A 95254 @78.5,53.9 lvl=42 req=36
 A 95261 @80.0,52.5 id=260231 lvl=42 req=38
 A 95120 @78.5,53.9 group=1 lvl=42 req=36
-C 95120 @77.0,72.5 group=1 mobs=257001
+C 95120 @77.0,72.7 group=1 mobs=257001
 C 95254 @82.8,51.5 mobs=260235
 T 95254 @79.0,54.2 id=259962
 T 95120 @79.5,52.7 group=1 id=259961
 A 96125 @59.5,64.0 id=259352 lvl=43 req=38
 T 95986 @59.5,64.0 group=1 id=259352
-C 95261 @59.5,56.4 mobs=263343,259046,263348,259269,255901
-T 95315 @66.7,81.0 id=257558
+C 95261 @59.2,57.2 mobs=263343,259046,263348,259269,255901
 T 95261 @80.0,52.5 id=260231
 A 95267 @80.0,52.5 id=260231 lvl=42 req=38
-C 95267 @74.8,71.8 mobs=260244
+C 95267 @74.7,72.0 mobs=260244
 T 95267 @80.0,52.5 id=260231
 T 96125 @68.5,12.8 id=259057
 A 95792 @30.2,69.1 id=262399 lvl=42 req=36
 A 95934 @30.2,69.1 id=262399 lvl=42 req=36
-C 95792 @30.0,72.9 mobs=262473,262477
+C 95792 @30.0,73.0 mobs=262473,262477
 C 95934 @30.1,73.3
 T 95792 @30.2,69.1 id=262399
 T 95934 @30.2,69.1 id=262399
@@ -1592,6 +1637,7 @@ ns.RegisterGuide({
     text = [[
 M stv
 G "Rejoins Vallée de Strangleronce" @28.1,76.2 r=40 upto=44
+B "Lie ta pierre de foyer à l'auberge" @27.0,77.3 id=6807
 T 627 @26.9,77.2 id=773
 A 595 @28.1,76.2 id=2490 lvl=41 req=37
 A 606 @27.8,77.1 id=2501 lvl=41 req=30
@@ -1601,19 +1647,22 @@ A 597 @27.3,69.5 lvl=41 req=37
 T 597 @28.1,76.2 id=2490
 A 599 @28.1,76.2 id=2490 lvl=41 req=37
 T 599 @27.2,77.0 id=2487
+C 606 @33.2,66.0 mobs=1557
+T 606 @26.9,73.6 id=2502
+A 607 @26.9,73.6 id=2502 lvl=41 req=30
+T 607 @27.8,77.1 id=2501
 A 209 @27.0,77.1 id=737 lvl=42 req=37 danger=1
 A 604 @27.2,77.0 id=2487 lvl=43 req=37
 A 617 @26.8,76.4 id=2494 lvl=43 req=38 danger=1
 C 604 @27.4,82.8 mobs=1563
 T 604 @27.2,77.0 id=2487
-C 606 @33.2,66.0 mobs=1557
 C 617 @27.1,62.2 mobs=1907 danger=1
-T 606 @26.9,73.6 id=2502
-A 607 @26.9,73.6 id=2502 lvl=41 req=30
 T 617 @26.8,76.4 id=2494 danger=1
-T 607 @27.8,77.1 id=2501
 A 623 @26.8,76.4 id=2494 lvl=43 req=38
+A 95384 "Tue ce monstre : son butin lance la quête" @47.2,38.5 mobs=780 lvl=40 req=32
+A 95385 "Tue ce monstre : son butin lance la quête" @47.2,38.5 mobs=780 lvl=43 req=35
 C 209 @46.4,40.1 mobs=667,696,780,783,669 danger=1
+C 95384 @47.4,39.4 mobs=780
 A 196 @35.7,10.8 id=715 lvl=41 req=28
 T 622 @37.7,3.3 id=770
 A 205 @37.8,3.6 id=739 lvl=40 req=30
@@ -1621,7 +1670,10 @@ C 205 @47.4,39.4 mobs=780,670
 C 196 @31.1,42.7 mobs=687
 T 196 @35.7,10.8 id=715
 T 205 @37.8,3.6 id=739
+H "Utilise ta pierre de foyer" @27.0,77.3 id=6807
 T 209 @27.0,77.1 id=737 danger=1
+T 95384 @28.3,76.3 id=260873
+T 95385 @28.3,76.3 id=260873
 ]],
 })
 
@@ -1633,11 +1685,11 @@ ns.RegisterGuide({
     next = "alliance-nightelf-42-stv-6",
     text = [[
 M riverglades
-H "Utilise ta pierre de foyer" @78.8,54.0 id=255894
+G "Rejoins Rives Claires" @79.5,52.7 r=40 upto=44
 A 95119 @79.5,52.7 id=259961 lvl=43 req=38
 A 95288 @77.1,52.9 id=255897 lvl=43 req=38
-C 95119 @86.4,35.6 mobs=257901,257910
-C 95288 @86.4,35.6 mobs=257901,257910
+C 95119 @87.0,37.1 mobs=257901,257910
+C 95288 @87.0,37.1 mobs=257901,257910
 T 95119 @79.5,52.7 id=259961
 T 95288 @77.1,52.9 id=255897
 A 95293 @77.1,52.9 id=255897 lvl=42 req=38
@@ -1648,10 +1700,8 @@ A 95295 @77.1,52.9 id=255897 lvl=40 req=36
 A 95296 @77.1,52.9 id=255897 lvl=40 req=36
 A 94886 @66.7,81.0 id=257558 lvl=44 req=38
 T 94886 @30.7,49.1 id=258023
-A 94888 @30.7,49.1 id=258023 lvl=44 req=38
 A 96015 @30.7,49.1 id=258023 lvl=43 req=38
-T 94888 @30.7,49.1 id=258023
-C 96015 @27.2,35.4 mobs=260996,260995
+C 96015 @27.2,35.2 mobs=260996,260995
 T 96015 @30.7,49.1 id=258023
 ]],
 })
@@ -1684,6 +1734,7 @@ T 609 @27.8,77.1 id=2501
 T 95325 @42.8,18.5
 A 95326 @42.8,18.5 lvl=39 req=36
 C 95326 @43.6,20.2 mobs=260429
+H "Utilise ta pierre de foyer" @27.0,77.3 id=6807
 T 95326 @27.4,74.1 id=3945
 A 95327 @27.4,74.1 id=3945 lvl=40 req=36
 ]],
@@ -1698,10 +1749,11 @@ ns.RegisterGuide({
     text = [[
 M riverglades
 G "Rejoins Rives Claires" @79.5,52.7 r=40 upto=45
+B "Lie ta pierre de foyer à l'auberge" @78.8,54.0 id=255894
 T 95327 @77.1,52.9 id=255897
 A 95122 @79.5,52.7 id=259961 lvl=44 req=38 danger=1
 A 95123 @79.5,52.7 id=259961 lvl=44 req=38
-C 95122 @78.7,34.1 mobs=257916,257915 danger=1
+C 95122 @78.7,34.0 mobs=257915,257916 danger=1
 C 95123 @78.8,34.3
 T 95122 @79.5,52.7 id=259961 danger=1
 T 95123 @79.5,52.7 id=259961
@@ -1709,13 +1761,16 @@ A 95165 @79.5,52.7 id=259961 lvl=44 req=38
 C 95165 @89.4,27.6
 T 95165 @79.5,52.7 id=259961
 A 94907 @66.8,81.1 id=257591 lvl=44 req=36
+A 94888 @30.7,49.1 id=258023 lvl=44 req=38
 A 94889 @30.7,49.1 id=258023 lvl=44 req=38
 C 94907 @26.6,47.8 mobs=258652
-C 94889 @28.5,43.7 mobs=256799,256797,256795
+C 94888 @28.0,41.9 mobs=256904
+C 94889 @28.8,43.1 mobs=256799,256797,256795
+T 94888 @30.7,49.1 id=258023
 T 94889 @30.7,49.1 id=258023
 T 94907 @66.8,81.1 id=257591
 A 96126 @68.5,12.8 id=259057 lvl=44 req=38
-C 96126 @66.9,18.8 mobs=263749
+C 96126 @66.9,18.6 mobs=263749
 T 96126 @68.5,12.8 id=259057
 A 94927 @68.5,12.8 id=259057 lvl=44 req=38
 T 94927 @59.5,64.0 id=259352
@@ -1732,16 +1787,16 @@ ns.RegisterGuide({
 M badlands
 G "Rejoins Terres ingrates" @42.4,52.9 r=40 upto=46
 A 703 @42.4,52.9 id=2817 lvl=40 req=33 danger=1
-A 733 @53.8,43.3 id=2860 lvl=40 req=35 danger=1
+A 733 @53.8,43.3 id=2860 lvl=40 req=35
 A 732 @61.9,54.3 id=2888 lvl=43 req=40
 A 712 @25.9,44.9 id=2921 lvl=42 req=35
 C 703 @16.2,60.1 mobs=4692,4693,5429,5428,2578 danger=1
-C 733 @10.9,76.5 mobs=2717,2720,2716,2718,2719 danger=1
+C 733 @10.9,76.5 mobs=2717,2720,2716,2718,2719
 C 732 @12.6,75.5 mobs=2944
 C 712 @4.0,79.9 mobs=2736
 T 712 @25.9,44.9 id=2921
 T 703 @42.4,52.9 id=2817 danger=1
-T 733 @53.8,43.3 id=2860 danger=1
+T 733 @53.8,43.3 id=2860
 A 706 @53.8,43.3 id=2860 lvl=45 req=40
 T 732 @61.9,54.3 id=2888
 C 706 @82.9,32.8 mobs=2725,2726
@@ -1814,12 +1869,12 @@ G "Rejoins Marécage d'Âprefange" @41.0,75.7 r=40 upto=47
 A 98205 @41.0,75.7 id=270723 lvl=44 req=39
 A 98215 @41.0,75.7 id=270723 lvl=44 req=39
 A 98231 @41.0,75.7 id=270727 lvl=44 req=39
-C 98231 @43.6,72.7
-T 98231 @41.0,75.7 id=270727
-C 98215 @44.1,66.4 mobs=4323,4331,4324,4329
+C 98231 @46.3,72.7
 C 98205 @46.8,67.2 mobs=4323,4324
+C 98215 @44.1,66.4 mobs=4323,4331,4324,4329
 T 98205 @41.0,75.7 id=270723
 T 98215 @41.0,75.7 id=270723
+T 98231 @41.0,75.7 id=270727
 A 1252 @29.8,48.2 lvl=40 req=30
 A 98233 @65.5,45.4 id=271167 lvl=42 req=36
 T 1252 @68.2,48.6 id=4944
@@ -1882,7 +1937,7 @@ ns.RegisterGuide({
     name = "Désolace 45-46",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 45, maxLevel = 46,
-    next = "alliance-nightelf-46-feralas-2",
+    next = "alliance-nightelf-46-shendralas",
     text = [[
 M desolace
 G "Rejoins Désolace" @66.5,7.9 r=40 upto=48
@@ -1891,13 +1946,34 @@ A 93224 @66.7,10.9 id=5396 lvl=40 req=30
 A 5501 @62.3,39.0 id=11438 lvl=39 req=33
 C 5501 @52.8,59.1
 T 5501 @62.3,39.0 id=11438
-C 93224 @68.0,79.2 mobs=254283,254284,255238,262838,253275
+C 93224 @68.0,79.3 mobs=255238,254283,254284,262838,253275
+A 93644 "Tue ce monstre : son butin lance la quête" @63.4,89.4 mobs=11559 lvl=45 req=35
 C 261 @63.5,90.0 mobs=11561
+C 93644 @64.1,90.1 mobs=11559,253272
 A 7028 @62.2,39.6 id=13656 lvl=47 req=41
 T 261 @66.5,7.9 id=1182
 T 93224 @66.7,10.9 id=5396
 C 7028 @28.5,62.5 mobs=13718,11688
 T 7028 @62.2,39.6 id=13656
+]],
+})
+
+ns.RegisterGuide({
+    id = "alliance-nightelf-46-shendralas",
+    name = "Shen'dralas 46-47",
+    faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
+    minLevel = 46, maxLevel = 47,
+    next = "alliance-nightelf-46-feralas-2",
+    text = [[
+M shendralas
+G "Rejoins Shen'dralas" @43.7,34.4 r=40 upto=48
+A 92914 @43.7,34.4 lvl=43 req=35
+C 92914 @43.7,34.4
+T 93644 @35.2,46.6 id=253471
+T 92914 @35.2,46.6 id=253471
+A 93568 "Tue ce monstre : son butin lance la quête" @28.9,67.3 mobs=255207 lvl=45 req=35
+C 93568 @46.5,52.1 mobs=255207
+T 93568 @47.5,65.6 id=255385
 ]],
 })
 
@@ -2028,7 +2104,7 @@ G "Rejoins Rives Claires" @79.5,52.7 r=40 upto=51
 T 95144 @77.1,52.9 id=255897
 T 95472 @77.1,52.9 id=255897
 A 95124 @79.5,52.7 id=259961 lvl=45 req=38
-C 95124 @89.8,29.9 mobs=257861
+C 95124 @89.8,29.7 mobs=257861
 T 95124 @79.5,52.7 id=259961
 ]],
 })
@@ -2046,6 +2122,7 @@ G "Rejoins Forgefer" @67.9,46.1 r=40 upto=52
 A 3448 @77.5,11.8 id=2916 lvl=52 req=45
 T 3448 @31.0,4.8 id=8507
 A 3450 @31.0,4.8 id=8507 lvl=52 req=45
+A 3790 @18.1,51.5 id=5111 lvl=50 req=47
 A 5090 @55.9,81.4 id=10877 lvl=50 req=50
 T 3450 @70.9,94.6 id=8517
 A 3451 @70.9,94.6 id=8517 lvl=52 req=45
@@ -2221,6 +2298,7 @@ M azshara
 G "Rejoins Azshara" @11.4,78.2 r=40 upto=56
 A 5535 @11.4,78.2 id=11548 lvl=47 req=45
 A 5536 @11.4,78.2 id=11548 lvl=47 req=45
+A 92345 @11.8,78.4 id=239822 lvl=55 req=45
 C 5535 @17.1,69.1 mobs=6116,6117
 C 5536 @20.1,61.8 mobs=6125,6126,6127
 T 5535 @11.4,78.2 id=11548
@@ -2267,10 +2345,9 @@ ns.RegisterGuide({
     next = "alliance-nightelf-54-felwood-2",
     text = [[
 M hyjal
-G "Rejoins Mont Hyjal" @43.9,37.8 r=40 upto=56
-A 92015 @43.9,37.8 id=249234 lvl=56 req=54
-T 92015 @43.9,37.8 id=249234
+G "Rejoins Mont Hyjal" @60.1,61.2 r=40 upto=56
 A 92008 @60.1,61.2 id=249235 lvl=56 req=54
+T 92008 @60.1,61.2 id=228216
 A 94479 @75.3,77.4 lvl=56 req=54
 T 94479 @73.3,81.9 id=256222
 A 96796 @73.3,81.9 id=256222 lvl=56 req=54
@@ -2285,7 +2362,7 @@ ns.RegisterGuide({
     name = "Gangrebois 54-55",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 54, maxLevel = 55,
-    next = "alliance-nightelf-54-winterspring",
+    next = "alliance-nightelf-54-darnassus",
     text = [[
 M felwood
 G "Rejoins Gangrebois" @54.1,86.8 r=40 upto=56
@@ -2301,69 +2378,42 @@ T 4101 @54.1,86.8 id=9528 danger=1
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-54-winterspring",
-    name = "Berceau-de-l'Hiver 54-55",
+    id = "alliance-nightelf-54-darnassus",
+    name = "Darnassus 54-55",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 54, maxLevel = 55,
-    next = "alliance-nightelf-55-hyjal-2",
+    next = "alliance-nightelf-54-hyjal-2",
     text = [[
-M winterspring
-G "Rejoins Berceau-de-l'Hiver" @61.4,39.0 r=40 upto=56
-T 92008 @61.3,36.9 id=228216
-A 6028 @61.4,39.0 id=10431 lvl=52 req=50
-A 6030 @61.4,39.0 id=10431 lvl=52 req=50
-A 6603 @60.7,38.2 id=11754 lvl=56 req=52
-T 5249 @52.0,30.4 id=11079
-A 5244 @52.0,30.4 id=11079 lvl=56 req=53
-T 5244 @52.1,30.4 id=10301
-T 980 @31.3,45.2 id=9298
-T 6603 @31.3,45.2 id=9298
-T 8465 @27.7,34.5 id=11556
-L 55 "Tue des monstres autour de toi jusqu'au niveau 55"
-A 3783 @60.9,37.6 id=10305 lvl=56 req=52
-A 92009 @61.3,36.9 id=228216 lvl=56 req=54
-C 3783 @66.7,43.2 mobs=7458,7457
-T 3783 @60.9,37.6 id=10305
-A 5245 @52.1,30.4 id=10301 lvl=56 req=53
-C 5245 @52.2,42.2
-A 5082 @31.3,45.2 id=9298 lvl=56 req=52
-C 5082 @40.6,43.5 mobs=7442,7440,7441
-T 5082 @31.3,45.2 id=9298
+M darnassus
+G "Rejoins Darnassus" @34.8,9.3 r=40 upto=56
+T 3790 @34.8,9.3 id=3516
+T 92345 @35.4,8.4 id=4217
+A 1047 @47.8,82.0 id=10878 lvl=55 req=54
+T 1047 @34.8,9.3 id=3516
 ]],
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-55-hyjal-2",
-    name = "Mont Hyjal 55-56",
+    id = "alliance-nightelf-54-hyjal-2",
+    name = "Mont Hyjal 54-55",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
-    minLevel = 55, maxLevel = 56,
-    next = "alliance-nightelf-55-epl",
+    minLevel = 54, maxLevel = 55,
+    next = "alliance-nightelf-55-winterspring",
     text = [[
 M hyjal
-G "Rejoins Mont Hyjal" @21.8,79.0 r=40 upto=57
-A 93828 @20.2,78.0 id=256626 lvl=57 req=54
-A 94504 @21.8,79.0 id=256627 lvl=57 req=54
-T 93828 @20.2,78.0 id=256626
-T 94504 @21.8,79.0 id=256627
-A 92702 @25.3,75.9 id=249549 lvl=56 req=54
-C 92702 @24.8,77.7
-T 92702 @25.3,75.9 id=249549
-B "Lie ta pierre de foyer à l'auberge" @15.7,50.5 id=258380
-A 96674 @15.9,52.7 id=248419 lvl=56 req=54
-C 96674 @13.2,51.1 mobs=265962
-T 96674 @15.9,52.7 id=248419
-A 93615 @31.3,50.3 id=255683 lvl=57 req=54
-T 93615 @31.3,50.3 id=255683
+L 55 "Tue des monstres autour de toi jusqu'au niveau 55"
+G "Rejoins Mont Hyjal" @60.1,61.2 r=40 upto=57
+A 92009 @60.1,61.2 id=228216 lvl=56 req=54
 A 92594 @60.1,61.2 id=249235 lvl=56 req=54
-C 92009 @60.4,62.2
+C 92009 @60.6,61.6
 T 92009 @60.1,61.2 id=249235
-C 92594 @62.7,69.3 mobs=248395
+C 92594 @62.6,69.3 mobs=248395
 T 92594 @60.1,61.2 id=249235
 A 91754 @54.0,84.4 id=248367 lvl=56 req=54
 C 91754 @61.8,82.5
 T 91754 @54.0,84.4 id=248367
 A 91755 @54.0,84.4 id=248367 lvl=56 req=54
-C 91755 @62.7,69.3 mobs=248395
+C 91755 @62.6,69.3 mobs=248395
 A 95568 @73.3,81.9 id=256222 lvl=56 req=54
 C 95568 @78.9,71.8
 T 95568 @73.3,81.9 id=256222
@@ -2373,6 +2423,48 @@ C 95569 @74.4,77.3
 T 93747 @73.3,81.9 id=256222
 T 95569 @73.3,81.9 id=256222
 T 91755 @54.0,84.4 id=248367
+A 92702 @25.3,75.9 id=249549 lvl=56 req=54
+C 92702 @24.8,77.7
+T 92702 @25.3,75.9 id=249549
+A 93828 @20.2,78.0 id=256626 lvl=57 req=54
+T 93828 @20.2,78.0 id=256626
+B "Lie ta pierre de foyer à l'auberge" @15.7,50.5 id=258380
+A 96674 @15.9,52.7 id=248419 lvl=56 req=54
+C 96674 @13.1,51.1 mobs=265962
+T 96674 @15.9,52.7 id=248419
+A 92015 @43.9,37.8 id=249234 lvl=56 req=54
+C 92015 @43.0,36.3 mobs=249746
+T 92015 @43.9,37.8 id=249234
+]],
+})
+
+ns.RegisterGuide({
+    id = "alliance-nightelf-55-winterspring",
+    name = "Berceau-de-l'Hiver 55-56",
+    faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
+    minLevel = 55, maxLevel = 56,
+    next = "alliance-nightelf-55-epl",
+    text = [[
+M winterspring
+G "Rejoins Berceau-de-l'Hiver" @60.9,37.6 r=40 upto=57
+B "Lie ta pierre de foyer à l'auberge" @61.4,38.8 id=11118
+A 3783 @60.9,37.6 id=10305 lvl=56 req=52
+A 6028 @61.4,39.0 id=10431 lvl=52 req=50
+A 6030 @61.4,39.0 id=10431 lvl=52 req=50
+A 6603 @60.7,38.2 id=11754 lvl=56 req=52
+C 3783 @66.7,43.2 mobs=7458,7457
+T 3783 @60.9,37.6 id=10305
+T 5249 @52.0,30.4 id=11079
+A 5244 @52.0,30.4 id=11079 lvl=56 req=53
+T 5244 @52.1,30.4 id=10301
+A 5245 @52.1,30.4 id=10301 lvl=56 req=53
+C 5245 @52.2,42.2
+T 980 @31.3,45.2 id=9298
+T 6603 @31.3,45.2 id=9298
+A 5082 @31.3,45.2 id=9298 lvl=56 req=52
+T 8465 @27.7,34.5 id=11556
+C 5082 @40.6,43.5 mobs=7442,7440,7441
+T 5082 @31.3,45.2 id=9298
 ]],
 })
 
@@ -2462,77 +2554,71 @@ T 4286 @84.6,68.7 id=9177
 
 ns.RegisterGuide({
     id = "alliance-nightelf-56-hyjal-3",
-    name = "Mont Hyjal 56-57",
+    name = "Mont Hyjal 56-58",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
-    minLevel = 56, maxLevel = 57,
-    next = "alliance-nightelf-57-silithus",
+    minLevel = 56, maxLevel = 58,
+    next = "alliance-nightelf-58-silithus",
     text = [[
 M hyjal
-H "Utilise ta pierre de foyer" @15.7,50.5 id=258380
-A 95027 @15.6,50.0 id=249968 lvl=57 req=54
-A 92100 @20.4,59.3 id=255009 lvl=58 req=54
-A 93952 @20.6,71.7 id=256978 lvl=57 req=54
+G "Rejoins Mont Hyjal" @21.1,78.5 r=40 upto=60
 A 93834 @21.1,78.5 id=256629 lvl=57 req=54
 C 93834 @21.5,78.5 mobs=256714
 T 93834 @21.1,78.5 id=256629
-A 96321 @36.7,78.2 id=278305 lvl=58 req=54
-C 93952 @37.9,68.4 mobs=252063
+A 93952 @20.6,71.7 id=256978 lvl=57 req=54
+A 92100 @20.4,59.3 id=255009 lvl=58 req=54
+B "Lie ta pierre de foyer à l'auberge" @15.7,50.5 id=258380
+A 95027 @15.6,50.0 id=249968 lvl=57 req=54
+T 92100 @8.8,46.5
 A 96979 @32.9,54.4 id=267109 lvl=57 req=56
 A 96145 @42.1,52.1 id=268168 lvl=58 req=55
 C 96979 @41.5,45.0
 A 92014 @43.9,37.8 id=249234 lvl=57 req=54
-C 92014 @43.4,33.9 mobs=249474
+C 92014 @43.3,34.0 mobs=249474
 T 92014 @43.9,37.8 id=249234
 A 96992 @43.9,37.8 id=249234 lvl=57 req=54
 C 96992 @33.0,45.8
 T 96979 @32.9,54.4 id=267109
-T 96992 @43.9,37.8 id=249234
-T 96145 @54.5,63.9 id=260825
+C 93952 @37.9,68.4 mobs=252063
+A 96321 @36.7,78.2 id=278305 lvl=58 req=54
 T 96321 @48.3,85.7 id=257753
 A 96131 @48.3,85.7 id=257753 lvl=58 req=54
+T 96145 @54.5,63.9 id=260825
+A 93197 @70.9,51.5 id=243815 lvl=58 req=56
+T 92842 @79.8,70.7 id=266803
 T 96131 @73.3,81.9 id=256222
 A 93759 @73.3,81.9 id=256222 lvl=56 req=54 danger=1
-C 95027 @74.1,77.3 mobs=261914,249053
-C 93759 @74.6,76.3 mobs=248041,256809 danger=1
+C 95027 @74.1,77.4 mobs=261914,249053
+C 93759 @75.0,75.9 mobs=248041,256809 danger=1
 T 93759 @73.3,81.9 id=256222 danger=1
 A 95611 @73.3,81.9 id=256222 lvl=56 req=54
-C 95611 @66.7,84.3
+C 95611 @66.8,83.5
 T 95611 @73.3,81.9 id=256222
 A 90487 @73.3,81.9 id=256222 lvl=56 req=54
-T 92842 @79.8,70.7 id=266803
-A 93197 @70.9,51.5 id=243815 lvl=58 req=56
-T 90487 @53.3,84.3 id=248366
+A 92011 @60.1,61.2 id=249235 lvl=58 req=54
 A 92147 @54.5,63.9 id=260825 lvl=58 req=55 danger=1
 A 96252 @54.5,63.9 id=260825 lvl=58 req=55
-C 92147 @52.7,58.7 mobs=249221,249222,260826,249223,249220 danger=1
-T 92147 @54.5,63.9 id=260825 danger=1
-A 92011 @60.1,61.2 id=249235 lvl=58 req=54
+C 92147 @52.5,58.5 mobs=249221,249222,260826,249223,249220 danger=1
 A 96296 @48.5,56.3 lvl=58 req=55
 C 96252 @47.3,58.1
 C 96296 @48.5,56.3
+T 92147 @54.5,63.9 id=260825 danger=1
 T 96252 @54.5,63.9 id=260825
 T 96296 @54.5,63.9 id=260825
-A 96959 @49.3,32.6 id=267121 lvl=59 req=56
-C 92011 @49.8,35.8
-T 96959 @49.3,32.6 id=267121
-T 92011 @60.1,61.2 id=249235
-A 92328 @60.1,61.2 id=249235 lvl=56 req=54
-T 92328 @60.1,61.2 id=249235
+T 90487 @53.3,84.3 id=248366
 A 91698 @31.5,58.6 id=244425 lvl=58 req=54
 A 96991 @32.9,54.4 id=267109 lvl=59 req=56
-C 91698 @30.2,58.2 mobs=259874
+C 91698 @30.1,58.1 mobs=259874
 T 91698 @31.5,58.6 id=244425
 A 91696 @31.5,58.6 id=244425 lvl=58 req=54
 A 90702 @22.5,48.6 lvl=58 req=54
-C 90702 @24.6,52.8 mobs=249228,267125
+C 90702 @24.6,52.9 mobs=249228,267125
 T 95027 @15.6,50.0 id=249968
 T 90702 @15.7,54.7 id=244517
 A 92449 @15.7,54.7 id=244517 lvl=58 req=54
-T 92100 @8.8,46.5
 A 96550 @8.8,46.5 lvl=58 req=54
-C 96550 @8.8,46.5
+C 96550 @9.1,46.7
 T 96550 @8.8,46.5 id=255038
-C 92449 @24.4,52.9 mobs=249228,249247
+C 92449 @24.5,53.9 mobs=249228,249247
 T 92449 @15.7,54.7 id=244517
 A 90750 @15.7,54.7 id=244517 lvl=55 req=54
 T 90750 @15.6,52.1 id=264521
@@ -2546,31 +2632,78 @@ A 92111 @20.6,71.7 id=256978 lvl=57 req=54
 T 92111 @21.1,80.2 id=256646
 A 93831 @21.1,80.2 id=256646 lvl=57 req=54
 A 93832 @21.8,79.0 id=256627 lvl=58 req=54
+A 94504 @21.8,79.0 id=256627 lvl=57 req=54
 A 95107 @21.8,79.0 id=256627 lvl=58 req=54
+T 94504 @21.8,79.0 id=256627
 C 93831 @32.8,75.4
 C 95107 @27.9,60.0 mobs=259875
 C 93832 @22.9,46.0 mobs=249237
+T 96992 @43.9,37.8 id=249234
+A 96959 @49.3,32.6 id=267121 lvl=59 req=56
+C 92011 @49.8,35.8
+T 96959 @49.3,32.6 id=267121
+T 96991 @68.3,46.7 id=264795
+T 92011 @60.1,61.2 id=249235
+A 92328 @60.1,61.2 id=249235 lvl=56 req=54
+T 92328 @60.1,61.2 id=249235
 T 93831 @21.1,80.2 id=256646
 T 93832 @21.8,79.0 id=256627
 T 95107 @21.8,79.4 id=256650
 A 95108 @21.8,79.4 id=256650 lvl=58 req=54
 T 95108 @21.8,79.0 id=256627
-T 96991 @68.3,46.7 id=264795
+A 92064 @25.3,75.9 id=249549 lvl=56 req=54 danger=1
+C 92064 @25.4,75.5 mobs=254501 danger=1
+T 92064 @25.3,75.9 id=249549 danger=1
+A 96559 @25.3,75.9 id=249549 lvl=57 req=54
+T 96559 @25.5,74.6 id=254644
+A 93383 @25.5,74.6 id=254644 lvl=57 req=54
+C 93383 @25.7,74.2
+T 93383 @25.5,74.6 id=254644
+A 92591 @15.7,54.7 id=244517 lvl=59 req=57 danger=1
+C 92591 @26.4,55.1 mobs=260148 danger=1
+A 93615 @31.3,50.3 id=255683 lvl=57 req=54 danger=1
+A 92593 @43.9,37.8 id=249234 lvl=59 req=54
+C 93615 @41.9,35.8 mobs=255773,255771,255685 danger=1
+A 92960 @43.8,32.2 id=263406 lvl=59 req=54
+A 95793 @43.7,31.9 id=249052 lvl=59 req=54
+C 95793 @50.9,36.4 mobs=249229
+C 92593 @53.7,33.5
+T 95793 @43.7,31.9 id=249052
+T 92593 @43.9,37.8 id=249234
+T 93615 @31.3,50.3 id=255683 danger=1
+T 92591 @15.7,54.7 id=244517 danger=1
+A 91688 @15.7,54.7 id=244517 lvl=59 req=54
+A 91883 @54.3,64.0 id=254131 lvl=59 req=55
+C 91883 @50.0,57.7 mobs=260826
+T 91883 @54.3,64.0 id=254131
+T 91688 @69.0,50.0 id=254915
+A 92017 @68.3,46.7 id=264795 lvl=59 req=56
+C 92960 @64.4,35.4 mobs=249230
+A 97009 @63.4,26.1 id=267097 lvl=59 req=56
+C 97009 @64.4,35.4 mobs=249230
+T 97009 @63.4,26.1 id=267097
+A 97010 @63.4,26.1 id=267097 lvl=59 req=56
+C 97010 @53.2,32.6
+T 92960 @43.8,32.2 id=263406
+T 97010 @63.4,26.1 id=267097
+C 92017 @74.2,31.9 mobs=249490,249491
+T 92017 @68.3,46.7 id=264795
 ]],
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-57-silithus",
-    name = "Silithus 57-58",
+    id = "alliance-nightelf-58-silithus",
+    name = "Silithus 58-59",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
-    minLevel = 57, maxLevel = 58,
-    next = "alliance-nightelf-58-hyjal-4",
+    minLevel = 58, maxLevel = 59,
+    next = "alliance-nightelf-59-hyjal-4",
     text = [[
 M silithus
-G "Rejoins Silithus" @51.6,38.6 r=40 upto=60
+G "Rejoins Silithus" @51.6,38.6 r=40 upto=61
 A 8277 @51.6,38.6 id=15189 lvl=55 req=54
 A 8280 @51.1,38.3 id=15191 lvl=55 req=54
 A 8284 @49.7,37.5 id=15183 lvl=58 req=54
+A 8283 @51.4,38.3 group=1 lvl=59 req=54
 C 8280 @53.4,17.3 mobs=11740
 C 8277 @60.7,21.9 mobs=11735,11738
 T 8277 @51.6,38.6 id=15189
@@ -2585,82 +2718,34 @@ A 8282 @51.6,38.5 id=15190 lvl=58 req=54
 C 8284 @22.1,10.4 mobs=14455
 T 8284 @49.7,37.5 id=15183
 A 8285 @49.7,37.5 id=15183 lvl=59 req=54
+A 8318 @48.6,37.8 id=15306 lvl=60 req=57 danger=1
+C 8318 @39.4,44.5 mobs=11880,11881,11882,15213,15201 danger=1
+T 8318 @48.6,37.8 id=15306 danger=1
 T 8285 @67.2,69.8 id=15194
+A 8279 @67.2,69.8 id=15194 lvl=60 req=54
 C 8282 @44.6,91.4
+C 8283 @45.1,92.3 group=1 mobs=15196
 T 8282 @51.6,38.5 id=15190
+C 8279 @26.4,36.6 mobs=15200,11803,11804
+T 8279 @67.2,69.8 id=15194
+A 8287 @67.2,69.8 id=15194 lvl=60 req=54
+A 8323 @67.2,69.8 id=15194 lvl=59 req=54 danger=1
+T 8287 @49.2,34.2 id=15181
+T 8283 @50.8,33.6 group=1 id=15182
+C 8323 @39.4,44.5 mobs=11880,11881,11882,15213,15201 danger=1
+T 8323 @67.2,69.8 id=15194 danger=1
 ]],
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-58-hyjal-4",
-    name = "Mont Hyjal 58-59",
+    id = "alliance-nightelf-59-hyjal-4",
+    name = "Mont Hyjal 59-60",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
-    minLevel = 58, maxLevel = 59,
-    next = "alliance-nightelf-59-winterspring-3",
+    minLevel = 59, maxLevel = 60,
+    next = "alliance-nightelf-59-winterspring-2",
     text = [[
 M hyjal
 H "Utilise ta pierre de foyer" @15.7,50.5 id=258380
-A 92591 @15.7,54.7 id=244517 lvl=59 req=57 danger=1
-C 92591 @26.2,54.5 mobs=260148 danger=1
-T 92591 @15.7,54.7 id=244517 danger=1
-A 91688 @15.7,54.7 id=244517 lvl=59 req=54
-A 95273 @20.2,78.0 id=256626 lvl=59 req=54
-A 92064 @25.3,75.9 id=249549 lvl=56 req=54 danger=1
-C 92064 @25.4,75.5 mobs=254501 danger=1
-T 92064 @25.3,75.9 id=249549 danger=1
-A 96559 @25.3,75.9 id=249549 lvl=57 req=54
-T 96559 @25.5,74.6 id=254644
-A 93383 @25.5,74.6 id=254644 lvl=57 req=54
-C 93383 @25.5,74.9
-T 93383 @25.5,74.6 id=254644
-C 95273 @32.4,60.7
-T 95273 @20.2,78.0 id=256626
-A 91883 @54.3,64.0 id=254131 lvl=59 req=55
-C 91883 @50.4,58.0 mobs=260826
-T 91883 @54.3,64.0 id=254131
-T 91688 @69.0,50.0 id=254915
-A 92017 @68.3,46.7 id=264795 lvl=59 req=56
-A 93521 @76.9,35.4 lvl=60 req=57
-C 92017 @74.1,32.2 mobs=249490,249491
-A 97009 @63.4,26.1 id=267097 lvl=59 req=56
-C 97009 @64.4,35.4 mobs=249230
-T 97009 @63.4,26.1 id=267097
-A 97010 @63.4,26.1 id=267097 lvl=59 req=56
-C 97010 @53.5,33.4
-A 92960 @43.8,32.2 id=263406 lvl=59 req=54
-A 95793 @43.7,31.9 id=249052 lvl=59 req=54
-A 92593 @43.9,37.8 id=249234 lvl=59 req=54
-C 95793 @50.9,36.4 mobs=249229
-C 92593 @53.6,33.4
-T 95793 @43.7,31.9 id=249052
-T 92593 @43.9,37.8 id=249234
-T 97010 @63.4,26.1 id=267097
-C 92960 @64.4,35.4 mobs=249230
-T 92017 @68.3,46.7 id=264795
-T 93521 @68.8,50.6 id=40833
-A 92016 @68.3,46.7 id=264795 lvl=60 req=56
-A 92533 @68.9,48.4 id=243855 lvl=60 req=56
-A 93407 @68.8,50.6 id=40833 lvl=60 req=57
-A 93584 @69.0,50.0 id=254915 lvl=60 req=56
-A 96302 @68.3,46.7 id=264795 lvl=60 req=56
-C 93584 @72.3,40.4 mobs=249551,264570
-C 96302 @70.8,40.4
-C 92016 @74.3,36.4
-C 93407 @74.5,40.4
-T 92016 @68.3,46.7 id=264795
-T 93407 @68.8,50.6 id=40833
-T 93584 @69.0,50.0 id=254915
-T 96302 @68.3,46.7 id=264795
-A 93127 @68.8,50.6 id=40833 lvl=60 req=54
-A 93547 @68.8,50.6 id=40833 lvl=60 req=57
-T 93127 @68.8,50.6 id=40833
-T 93547 @68.8,50.6 id=40833
-A 92329 @60.1,61.2 id=249235 lvl=60 req=54
-C 92329 @60.3,63.0
-T 92329 @60.1,61.2 id=249235
-T 92960 @43.8,32.2 id=263406
-C 92533 @72.3,27.9 mobs=275174,249551,275173,264570
-T 92533 @68.9,48.4 id=243855
 A 91697 @21.1,80.2 id=256646 lvl=57 req=54 danger=1
 C 91697 @21.8,79.2 mobs=256650,256627 danger=1
 T 91697 @21.8,79.0 id=256627 danger=1
@@ -2671,7 +2756,29 @@ C 93825 @30.8,79.2
 C 93826 @33.2,69.2 mobs=252116,252096
 T 93825 @20.8,79.8 id=260661
 T 93826 @21.8,79.4 id=256650
-C 93827 @51.2,58.1 mobs=249221,249222,260826,249220
+C 93827 @51.5,58.0 mobs=249221,249222,260826,249220
+A 92016 @68.3,46.7 id=264795 lvl=60 req=56
+A 92533 @68.9,48.4 id=243855 lvl=60 req=56
+A 93407 @68.8,50.6 id=40833 lvl=60 req=57
+A 93584 @69.0,50.0 id=254915 lvl=60 req=56
+A 96302 @68.3,46.7 id=264795 lvl=60 req=56
+A 93422 @70.7,51.2 group=1 id=255151 lvl=60 req=54
+C 93584 @72.3,40.4 mobs=249551,264570
+C 96302 @70.6,40.4
+C 93422 @78.6,33.2 group=1 mobs=264508
+C 92016 @74.1,36.3
+C 93407 @74.5,40.4
+T 92016 @68.3,46.7 id=264795
+T 93407 @68.8,50.6 id=40833
+T 93584 @69.0,50.0 id=254915
+T 96302 @68.3,46.7 id=264795
+A 93127 @68.8,50.6 id=40833 lvl=60 req=54
+A 93547 @68.8,50.6 id=40833 lvl=60 req=57
+T 93127 @68.8,50.6 id=40833
+T 93547 @68.8,50.6 id=40833
+C 92533 @72.3,27.8 mobs=275174,249551,275173,264570
+T 92533 @68.9,48.4 id=243855
+T 93422 @70.7,51.2 group=1 id=255151
 T 93827 @18.5,78.6 id=256660
 A 93833 @21.8,79.4 id=256650 lvl=57 req=54
 A 96666 @21.8,79.4 id=256650 lvl=57 req=54
@@ -2682,7 +2789,7 @@ T 93833 @21.8,79.4 id=256650
 })
 
 ns.RegisterGuide({
-    id = "alliance-nightelf-59-winterspring-3",
+    id = "alliance-nightelf-59-winterspring-2",
     name = "Berceau-de-l'Hiver 59-60",
     faction = "Alliance", race = { NightElf = true }, path = "alliance-nightelf",
     minLevel = 59, maxLevel = 60,
@@ -2713,8 +2820,8 @@ T 4861 @59.0,59.8
 A 4863 @59.0,59.8 lvl=59 req=53
 T 4863 @61.4,60.7
 A 4864 @61.4,60.7 lvl=59 req=53
-C 969 @66.8,57.7 mobs=269213,7429,7428,10198
-C 97490 @66.8,57.7 group=1 mobs=269213
+C 969 @66.6,57.1 mobs=269213,7429,7428,10198
+C 97490 @66.6,57.1 group=1 mobs=269213
 T 969 @61.9,38.3 id=10307
 T 97490 @61.9,38.2 group=1 id=11757
 C 4864 @64.5,22.0 mobs=7453,7452,7454
