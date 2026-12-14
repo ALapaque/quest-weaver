@@ -1,5 +1,9 @@
 # Questweaver
 
+## v1.12.4
+
+- **Données de quêtes mises à jour** (QuestieDB, EG Link et Polestar du 14/12/2026). 30 quête(s) ajoutée(s) aux routes, 27 retirée(s). 613 quêtes en moyenne par parcours, environ 73 h jusqu'au 60.
+
 ## v1.12.3
 
 - **Données de quêtes mises à jour** (QuestieDB, EG Link et Polestar du 07/12/2026). 61 quête(s) ajoutée(s) aux routes, 77 retirée(s). 612 quêtes en moyenne par parcours, environ 74 h jusqu'au 60.
